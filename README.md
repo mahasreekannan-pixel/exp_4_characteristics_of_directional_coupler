@@ -55,6 +55,7 @@ P3 = Port 3 Output (P1 is input)
 
 P4 = Port 3 Output (P2 is input) [P1 is matched termination]
 
+
 ---
 ## Calculation
 
@@ -66,11 +67,13 @@ Isolation (dB) = P1-P4
 
 Directivity (dB) = P3-P4
 
+<img width="269" height="368" alt="image" src="https://github.com/user-attachments/assets/e9077631-7a79-4b34-b104-d8da11c89257" />
+
 ---
 
 ## Observation
+<img width="286" height="216" alt="image" src="https://github.com/user-attachments/assets/5ff981cb-f787-43ae-8e88-cdd8278c76c8" />
 
-*(Include your own calculation relevant to the experiment.)*
 
 
 ## Precautions
@@ -82,5 +85,22 @@ Directivity (dB) = P3-P4
 ---
 
 ## Conclusion
-
-*(Write your own.)*
+The characteristics of the multi-hole directional coupler were studied at an operating frequency of 
+9.45
+ GHz
+.The Insertion Loss of the primary line was found to be 
+1.3
+ dB
+, indicating low forward attenuation across the main waveguide guide path.The Coupling Factor was determined to be 
+10.1
+ dB
+, verifying that the component behaves nominally as a 
+10
+ dB
+ directional coupler.The Isolation was measured as 
+37.7
+ dB
+, showing high power rejection at the isolated arm.The Directivity of the coupler was evaluated to be 
+27.6
+ dB
+, confirming effective discrimination between forward-traveling and reverse-traveling microwave signals.
